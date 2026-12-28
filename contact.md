@@ -14,7 +14,7 @@ description: Contact
 | Thursday  | 10:30am - 2:00pm | 5:00pm - 8:00pm  |
 | Friday    | 10:30am - 2:00pm | 5:00pm - 8:00pm  |
 | Saturday  | 10:30am - 2:00pm | 5:00pm - 8:00pm  |
-| Sunday    |      Closed      |     Closed       |
+| Sunday    | 10:30am - 2:00pm | 5:00pm - 8:00pm  |
 
 ## Address
-#1301, 19th main, HBR layout, 5th Block, Bangalore - 560043
+1372, 1st Cross, HBR Layout, 5th Block, Bangalore 560043
