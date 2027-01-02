@@ -8,13 +8,13 @@ description: Contact
 | --------- | ---------------  | -----------------|
 | Day       | Morning Hours    | Afternoon Hours  |
 | --------- | ---------------  | -----------------|
-| Monday    | 10:30am - 2:00pm | 5:00pm - 8:00pm  |
-| Tuesday   | 10:30am - 2:00pm | 5:00pm - 8:00pm  |
-| Wednesday | 10:30am - 2:00pm | 5:00pm - 8:00pm  |
-| Thursday  | 10:30am - 2:00pm | 5:00pm - 8:00pm  |
-| Friday    | 10:30am - 2:00pm | 5:00pm - 8:00pm  |
-| Saturday  | 10:30am - 2:00pm | 5:00pm - 8:00pm  |
-| Sunday    | 10:30am - 2:00pm | 5:00pm - 8:00pm  |
+| Monday    | 10:30am - 1:30pm | 5:00pm - 8:00pm  |
+| Tuesday   | 10:30am - 1:30pm | 5:00pm - 8:00pm  |
+| Wednesday | 10:30am - 1:30pm | 5:00pm - 8:00pm  |
+| Thursday  | 10:30am - 1:30pm | 5:00pm - 8:00pm  |
+| Friday    | 10:30am - 1:30pm | 5:00pm - 8:00pm  |
+| Saturday  | 10:30am - 1:30pm | 5:00pm - 8:00pm  |
+| Sunday    | 10:30am - 1:30pm | 5:00pm - 8:00pm  |
 
 ## Address
 1372, 1st Cross, HBR Layout, 5th Block, Bangalore 560043
