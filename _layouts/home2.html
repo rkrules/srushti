@@ -27,8 +27,16 @@ bodyClass: "page-home"
   {% endif %}
 </div>
 
-<!-- ========== CAMP BANNER (temporary: remove after 9 January 2027) ========== -->
-<section class="section-camp-banner">
+<!-- ========== CAMP BANNER ==========
+     Thyroid Care Camp, Saturday 9 January 2027, 7am to 1pm.
+     This block expires by itself and needs no manual removal: a visitor only sees it
+     until the end of 9 January 2027 IST, and any rebuild from 10 January drops it
+     from the HTML as well.
+-->
+{% assign camp_build_ts = site.time | date: '%s' | plus: 0 %}
+{% assign camp_end_ts = '2027-01-10 00:00:00 +0530' | date: '%s' | plus: 0 %}
+{% if camp_build_ts < camp_end_ts %}
+<section class="section-camp-banner" id="camp-banner">
   <div class="container">
     <a href="https://wa.me/919980616152" target="_blank" rel="noopener">
       <img src="{{ '/images/thyroid-care-camp-jan-2027.jpg' | relURL }}"
@@ -37,6 +45,15 @@ bodyClass: "page-home"
     </a>
   </div>
 </section>
+<script>
+  /* Hide the camp banner from 10 January 2027 (IST) onward, without waiting for a rebuild. */
+  (function () {
+    var endsAt = new Date('2027-01-10T00:00:00+05:30').getTime();
+    var banner = document.getElementById('camp-banner');
+    if (banner && Date.now() >= endsAt) { banner.style.display = 'none'; }
+  })();
+</script>
+{% endif %}
 
 <!-- ========== TRUST BAR ========== -->
 <div class="trust-bar">
